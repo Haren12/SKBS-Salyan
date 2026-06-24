@@ -1,0 +1,6 @@
+{
+  "name": "Shree Krishna Boarding School",
+  "description": "Official website of Shree Krishna Boarding School, Devasthal, Salyan, Nepal - English and Nepali bilingual portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
